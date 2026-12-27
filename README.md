@@ -1,2 +1,2 @@
-this is a sessionStorageDemo data <br>
-Author:- avinash kanade
+This is a SessionStorageDemo project. <br>
+Author: Avinash Kanade
